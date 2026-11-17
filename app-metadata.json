@@ -1,0 +1,13 @@
+{
+  "name": "Part-DB",
+  "source": "https://docs.part-db.de/",
+  "docker_image": "partdborg/part-db:new_admin_pages",
+  "version": "new_admin_pages",
+  "repository": "https://github.com/waskevin/tnas-app-part-db",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "description": "Part-DB container application prepared for TerraMaster TOS",
+  "submission_status": "not_submitted"
+}
