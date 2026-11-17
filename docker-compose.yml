@@ -1,9 +1,6 @@
 services:
   part-db:
-    image: 
-partdborg/part-db
-:
-new_admin_pages
+    image: partdborg/part-db:new_admin_pages
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
