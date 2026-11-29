@@ -22,8 +22,10 @@ Part-DB 是一个可在自有 NAS 上运行的容器应用。
 ## Docker 运行示例
 
 ```bash
-docker run -d --name part-db --restart unless-stopped -e TZ=Asia/Shanghai partdborg/part-db:new_admin_pages
+docker compose up -d
 ```
+
+The compose file follows the [official Docker installation](https://docs.part-db.de/installation/installation_docker.html): it exposes host port 10077 to container port 80, stores the SQLite database under `./db`, and persists uploads and public media. Set a unique `PARTDB_APP_SECRET` before production use.
 
 如应用提供 Web UI，请根据上游文档和镜像暴露端口配置 TOS 应用端口映射；不要直接复用系统保留端口。数据目录应映射到 NAS 应用数据目录，以便升级和备份。
 
