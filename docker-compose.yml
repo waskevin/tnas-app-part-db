@@ -1,6 +1,22 @@
 services:
   part-db:
-    image: partdborg/part-db:new_admin_pages
+    image: jbtronics/part-db1:latest
     restart: unless-stopped
+    ports:
+      - "10077:80"
     environment:
       TZ: Asia/Shanghai
+      APP_ENV: docker
+      DATABASE_URL: sqlite:///%kernel.project_dir%/var/db/app.db
+      DATABASE_SQLITE_ENFORCE_FOREIGN_KEYS: "1"
+      APP_SECRET: ${PARTDB_APP_SECRET:-change-me-before-production}
+      DEFAULT_LANG: en
+      DEFAULT_TIMEZONE: Asia/Shanghai
+      BASE_CURRENCY: CNY
+      INSTANCE_NAME: Part-DB
+      ALLOW_ATTACHMENT_DOWNLOADS: "0"
+      USE_GRAVATAR: "0"
+    volumes:
+      - ./uploads:/var/www/html/uploads
+      - ./public_media:/var/www/html/public/media
+      - ./db:/var/www/html/var/db
