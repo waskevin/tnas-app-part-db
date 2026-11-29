@@ -1,0 +1,13 @@
+{
+  "name": "Part-DB",
+  "source": "https://docs.part-db.de/",
+  "docker_image": "jbtronics/part-db1:latest",
+  "version": "latest",
+  "repository": "https://github.com/waskevin/tnas-app-part-db",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "description": "Part-DB is a self-hosted inventory and parts-management web application with SQLite-backed persistent data, uploads, and media.",
+  "submission_status": "not_submitted"
+}
