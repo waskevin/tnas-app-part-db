@@ -8,6 +8,5 @@
     "linux/amd64",
     "linux/arm64"
   ],
-  "description": "Part-DB is a self-hosted inventory and parts-management web application with SQLite-backed persistent data, uploads, and media.",
-  "submission_status": "not_submitted"
+  "description": "Part-DB is a self-hosted inventory and parts-management web application with SQLite-backed persistent data, uploads, and media."
 }
