@@ -9,7 +9,8 @@ services:
       APP_ENV: docker
       DATABASE_URL: sqlite:///%kernel.project_dir%/var/db/app.db
       DATABASE_SQLITE_ENFORCE_FOREIGN_KEYS: "1"
-      APP_SECRET: ${PARTDB_APP_SECRET:-change-me-before-production}
+      APP_SECRET: ${PARTDB_APP_SECRET:?set_a_long_random_partdb_app_secret}
+      DB_AUTOMIGRATE: "true"
       DEFAULT_LANG: en
       DEFAULT_TIMEZONE: Asia/Shanghai
       BASE_CURRENCY: CNY
