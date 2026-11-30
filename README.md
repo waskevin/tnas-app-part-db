@@ -47,7 +47,6 @@ The compose file follows the [official Docker installation](https://docs.part-db
 - 上游：https://docs.part-db.de/
 - 镜像：https://hub.docker.com/r/partdborg/part-db
 
-
 ## 仓库文件
 
 - README.md：项目说明与双架构部署说明。
